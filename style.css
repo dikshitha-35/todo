@@ -1,0 +1,165 @@
+/* Global Styles */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: linear-gradient(135deg, pink, purple);
+    min-height: 100vh;
+    color: #fff;
+}
+
+/* Headings */
+h1 {
+    margin-top: 40px;
+    color: #fff;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+    font-size: 36px;
+}
+
+/* Form Containers */
+#myForm, #registerForm, #loginForm {
+    margin: 20px 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background: rgba(255, 255, 255, 0.1);
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 16px rgba(0,0,0,0.3);
+    backdrop-filter: blur(5px);
+}
+
+/* Inputs */
+input {
+    padding: 12px;
+    width: 280px;
+    border: 1px solid #fff;
+    border-radius: 8px;
+    font-size: 15px;
+    outline: none;
+    margin-bottom: 15px;
+    background: rgba(255,255,255,0.2);
+    color: #fff;
+    transition: 0.3s;
+}
+
+input::placeholder {
+    color: #f0f0f0;
+}
+
+input:focus {
+    border-color: #fff;
+    box-shadow: 0 0 10px rgba(255,255,255,0.6);
+}
+
+/* Buttons */
+button {
+    padding: 12px 20px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    margin: 5px 0;
+    transition: 0.3s;
+    font-weight: bold;
+}
+
+/* TODO Buttons */
+#btn {
+    background: #28a745;
+    color: white;
+}
+
+#btn:hover {
+    background: #218838;
+}
+
+/* Register/Login Buttons */
+#registerBtn, #loginBtn {
+    background: #ff6f61;
+    color: white;
+}
+
+#registerBtn:hover, #loginBtn:hover {
+    background: #ff3b2d;
+}
+
+/* Logout Button */
+#logoutBtn {
+    background: #ffc107;
+    color: #333;
+    display: none;
+    margin-left: 10px;
+}
+
+#logoutBtn:hover {
+    background: #e0a800;
+}
+
+/* Task List */
+ul {
+    list-style-type: none;
+    padding: 0;
+    width: 350px;
+    margin-bottom: 30px;
+}
+
+li {
+    background: rgba(255,255,255,0.2);
+    padding: 12px;
+    margin: 10px 0;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    box-shadow: 0 6px 12px rgba(0,0,0,0.2);
+    color: #fff;
+    transition: transform 0.2s;
+}
+
+li:hover {
+    transform: translateY(-3px);
+}
+
+/* Task Buttons */
+li button {
+    padding: 6px 12px;
+    border-radius: 6px;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+li button:first-of-type {
+    background-color: #00bfff;
+    color: white;
+}
+
+li button:last-of-type {
+    background-color: #ff4c4c;
+    color: white;
+}
+
+li button:hover {
+    opacity: 0.8;
+}
+
+/* Links */
+p a {
+    color: #fff;
+    font-weight: bold;
+    text-decoration: underline;
+}
+
+p a:hover {
+    color: #ffd700;
+}
+
+/* Responsive */
+@media screen and (max-width: 400px) {
+    input, button, ul {
+        width: 90%;
+    }
+}
